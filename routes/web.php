@@ -42,5 +42,7 @@ Route::middleware('auth')->group(function () {
         Route::delete('/hapus/{id}', [StaffController::class, 'destroy']);
 
     });
-
+    });
+    Route::get('/api/staff', function () {
+    return \App\Models\Staff::all();
 });
